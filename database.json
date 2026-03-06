@@ -1,0 +1,60 @@
+{
+    "development": {
+        "driver": "pg",
+        "host": {
+            "ENV": "DB_HOST"
+        },
+        "port": {
+            "ENV": "DB_PORT"
+        },
+        "user": {
+            "ENV": "DB_USER"
+        },
+        "password": {
+            "ENV": "DB_PASSWORD"
+        },
+        "database": {
+            "ENV": "DB_NAME"
+        },
+        "schema": "public"
+    },
+    "staging": {
+        "driver": "pg",
+        "host": {
+            "ENV": "DB_HOST"
+        },
+        "port": {
+            "ENV": "DB_PORT"
+        },
+        "user": {
+            "ENV": "DB_USER"
+        },
+        "password": {
+            "ENV": "DB_PASSWORD"
+        },
+        "database": {
+            "ENV": "DB_NAME"
+        },
+        "schema": "public"
+    },
+    "production": {
+        "driver": "pg",
+        "host": {
+            "ENV": "DB_HOST"
+        },
+        "port": {
+            "ENV": "DB_PORT"
+        },
+        "user": {
+            "ENV": "DB_USER"
+        },
+        "password": {
+            "ENV": "DB_PASSWORD"
+        },
+        "database": {
+            "ENV": "DB_NAME"
+        },
+        "schema": "public",
+        "ssl": true
+    }
+}
